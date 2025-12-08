@@ -1,0 +1,306 @@
+[
+  {
+    "id": "1",
+    "title": "DropCrypt",
+    "description": "Anonyme Ende-zu-Ende verschlüsselte Messaging-Plattform mit Zero-Knowledge-Architektur",
+    "contentBlocks": [
+      {
+        "type": "text",
+        "content": "DropCrypt ist eine sichere Plattform für den anonymen Austausch verschlüsselter Nachrichten. Mit einer Zero-Knowledge-Architektur wird sichergestellt, dass selbst der Server keine Kenntnis über die übertragenen Inhalte hat.\n\nDie Plattform ermöglicht es Nutzern, vertrauliche Nachrichten sicher und anonym auszutauschen, ohne dabei Kompromisse bei der Benutzerfreundlichkeit einzugehen."
+      },
+      {
+        "type": "features",
+        "title": "Sicherheits-Features",
+        "layout": "grid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "🔐",
+            "title": "Ende-zu-Ende Verschlüsselung",
+            "description": "Alle Nachrichten werden clientseitig mit AES verschlüsselt, bevor sie den Server erreichen"
+          },
+          {
+            "icon": "🎭",
+            "title": "Zero-Knowledge-Architektur",
+            "description": "Der Server hat zu keinem Zeitpunkt Zugriff auf unverschlüsselte Nachrichten oder Metadaten"
+          },
+          {
+            "icon": "🔑",
+            "title": "RSA-Schlüsselaustausch",
+            "description": "Sichere Generierung und Austausch von Verschlüsselungsschlüsseln mittels RSA"
+          },
+          {
+            "icon": "👤",
+            "title": "Anonymität",
+            "description": "Keine Registrierung erforderlich - vollständig anonyme Nutzung möglich"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "style": "info",
+        "title": "Zero-Knowledge Prinzip",
+        "content": "Durch die clientseitige Verschlüsselung und Zero-Knowledge-Architektur hat der Server zu keinem Zeitpunkt Zugriff auf unverschlüsselte Inhalte.\n\nSelbst im Falle eines Server-Hacks bleiben alle Nachrichten durch die starke AES-256 Verschlüsselung geschützt."
+      }
+    ],
+    "image": "/projects/dropcrypt/dropcrypt-1.png",
+    "images": [
+      "/projects/dropcrypt/dropcrypt-2.png",
+      "/projects/dropcrypt/dropcrypt-3.png"
+    ],
+    "icon": "🔐",
+    "tags": ["Twig", "HTML", "CSS", "JavaScript", "PHP", "Symfony", "Security", "AES", "RSA"],
+    "link": "",
+    "github": "",
+    "featured": true,
+    "status": "in-progress"
+  },
+  {
+    "id": "2",
+    "title": "MediaWiki",
+    "description": "Administration einer eigenen MediaWiki Instanz, für lokale Dokumentation von Projekten und Tools",
+    "longDescription": "Eigene MediaWiki-Installation für die strukturierte Dokumentation von Projekten, Tools und technischen Prozessen. Die Instanz läuft containerisiert auf ProxMox und ist über einen Reverse Proxy mit SSL/HTTPS abgesichert.\n\nDas System dient als zentrales Wissensmanagementsystem und ermöglicht eine effiziente Organisation von Projektdokumentation, Anleitungen und technischen Spezifikationen.",
+    "image": "",
+    "icon": "📚",
+    "tags": ["Docker", "ProxMox", "Linux", "Reverse Proxy", "SSL", "HTTPS"],
+    "link": "",
+    "github": "",
+    "featured": true,
+    "status": "live"
+  },
+  {
+    "id": "3",
+    "title": "XMR-Mining Rig",
+    "description": "Dediziertes Mining-System für Monero (XMR) auf Basis eines AMD Ryzen 9 5900X Prozessors, betrieben durch überschüssige PV-Energie.",
+    "contentBlocks": [
+      {
+        "type": "text",
+        "content": "Spezialisiertes Mining-System für Monero (XMR) auf Basis eines AMD Ryzen 9 5900X Prozessors. Das System ist für den RandomX-Algorithmus optimiert und wird nachhaltig durch überschüssige Photovoltaik-Energie betrieben.\n\nDurch die Nutzung von Solarstrom wird das Mining nicht nur kosteneffizient, sondern auch umweltfreundlich betrieben. Das System erreicht eine optimale Hash-Rate bei minimalem Energieverbrauch."
+      },
+      {
+        "type": "metrics",
+        "title": "Performance-Kennzahlen",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "⚡",
+            "label": "Hashrate",
+            "value": "~14.000 H/s"
+          },
+          {
+            "icon": "🔌",
+            "label": "Leistungsaufnahme",
+            "value": "~220 Watt"
+          },
+          {
+            "icon": "🌡️",
+            "label": "CPU-Temperatur",
+            "value": "~68°C"
+          }
+        ]
+      },
+      {
+        "type": "features",
+        "title": "Hardware-Komponenten",
+        "layout": "grid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "🖥️",
+            "title": "AMD Ryzen 9 5900X",
+            "description": "12-Core Prozessor optimiert für RandomX-Algorithmus mit konstanter Performance"
+          },
+          {
+            "icon": "❄️",
+            "title": "be quiet! Dark Rock Pro 5",
+            "description": "Hochleistungs-CPU-Kühler für stabile Temperaturen auch bei Dauerbetrieb"
+          },
+          {
+            "icon": "☀️",
+            "title": "PV-Energie betrieben",
+            "description": "Nachhaltiger Betrieb durch überschüssige Photovoltaik-Energie"
+          },
+          {
+            "icon": "🐧",
+            "title": "Linux-basiert",
+            "description": "Stabiles und effizientes Betriebssystem für 24/7 Betrieb"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "style": "success",
+        "title": "Nachhaltiges Mining",
+        "content": "Das Mining Rig wird ausschließlich mit überschüssiger Solarenergie betrieben, was das Mining nicht nur kosteneffizient, sondern auch umweltfreundlich macht.\n\nDurch die intelligente Nutzung von PV-Überschuss wird keine zusätzliche Energie aus dem Netz bezogen."
+      },
+      {
+        "type": "features",
+        "title": "Monitoring & API",
+        "layout": "grid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "📊",
+            "title": "Grafana Dashboard",
+            "description": "Echtzeit-Visualisierung von Performance-Metriken, Temperaturen und Mining-Statistiken"
+          },
+          {
+            "icon": "📈",
+            "title": "Prometheus Metriken",
+            "description": "Umfassende Datenerfassung für langfristige Analyse und Optimierung"
+          },
+          {
+            "icon": "🔌",
+            "title": "Python Flask API",
+            "description": "Dedizierte REST-API zur Abfrage von Performance- und Temperaturdaten ohne Performance-Einbußen"
+          },
+          {
+            "icon": "💰",
+            "title": "Pool-Integration",
+            "description": "Automatische Abfrage von Payout-Statistiken direkt vom Mining Pool über die Payment-Adresse"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Technische Umsetzung",
+        "content": "Der Miner stellt Performance- und Temperaturdaten über eine dedizierte Flask-API bereit, die in Python entwickelt wurde. Diese Metriken werden von Prometheus gesammelt und in einem Grafana Dashboard in Echtzeit visualisiert.\n\nDie API-Integration verursacht keine merklichen Performance-Einbußen beim Mining-Prozess. Zusätzlich werden die Payout-Statistiken direkt vom Mining Pool über die Payment-Adresse abgefragt und im Monitoring-System dargestellt, was eine umfassende Übersicht über Mining-Performance und Erträge ermöglicht."
+      },
+      {
+        "type": "callout",
+        "style": "info",
+        "title": "Stabile Performance",
+        "content": "Der Dark Rock Pro 5 Kühler von be quiet! hält die CPU-Temperatur konstant bei ca. 68°C, was eine stabile und zuverlässige Performance auch bei 24/7 Dauerbetrieb gewährleistet.\n\nDie Hashrate bleibt dabei konstant bei etwa 14.000 H/s ohne thermische Einbrüche."
+      }
+    ],
+    "image": "/projects/xmr-rig/xmr-rig.jpg",
+    "images": [
+      "/projects/xmr-rig/xmr-rig-2.png",
+      "/projects/xmr-rig/xmr-rig-3.png"
+    ],
+    "icon": "⛏️",
+    "tags": ["XMR", "Mining", "RandomX", "Hardware", "Grafana", "Prometheus", "Linux", "Python", "Flask", "API", "JSON"],
+    "link": "",
+    "github": "",
+    "featured": true,
+    "status": "live"
+  },
+  {
+    "id": "4",
+    "title": "Corona Pooltest Verwaltung",
+    "description": "Webanwendung zur Verwaltung der Corona Pooltests",
+    "contentBlocks": [
+      {
+        "type": "text",
+        "content": "Die Webanwendung wurde entwickelt, um den kompletten Prozess der Corona-Pooltestungen während der Pandemie strukturiert und digital abzubilden.\n\nGrundlage war ein internes Testverfahren, bei dem alle Mitarbeiterinnen und Mitarbeiter zweimal pro Woche eine Speichelprobe abgaben. Diese Proben wurden je nach Arbeitsbereich gruppiert und zu sogenannten Pools zusammengefasst."
+      },
+      {
+        "type": "workflow",
+        "title": "Test-Ablauf",
+        "steps": [
+          {
+            "number": 1,
+            "title": "Probenabgabe",
+            "description": "Zweimal pro Woche gaben alle Mitarbeiter eine Speichelprobe ab. Für jede Person wurden zwei Proben genommen: eine Poolprobe und eine Backup-Probe.",
+            "icon": "🧪"
+          },
+          {
+            "number": 2,
+            "title": "Pool-Bildung",
+            "description": "Die Proben wurden nach Arbeitsbereichen (Büro, Fertigung, Montage) gruppiert und zu Pools zusammengefasst.",
+            "icon": "📦"
+          },
+          {
+            "number": 3,
+            "title": "Labor-Test",
+            "description": "Die gebildeten Pools wurden an ein Labor in Erlangen übergeben und auf Corona-Infektionen getestet.",
+            "icon": "🔬"
+          },
+          {
+            "number": 4,
+            "title": "Ergebnis & Zertifikat",
+            "description": "Bei negativem Ergebnis erhielten die Mitarbeiter ein Zertifikat. Bei positivem Pool wurden die Backup-Proben einzeln untersucht.",
+            "icon": "📋"
+          }
+        ]
+      },
+      {
+        "type": "metrics",
+        "title": "Projektkennzahlen",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "👥",
+            "label": "Teilnehmer",
+            "value": "60+"
+          },
+          {
+            "icon": "🧪",
+            "label": "Pool-Bereiche",
+            "value": "3"
+          },
+          {
+            "icon": "📊",
+            "label": "Tests pro Woche",
+            "value": "120+"
+          }
+        ]
+      },
+      {
+        "type": "features",
+        "title": "Hauptfunktionen",
+        "layout": "grid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "👥",
+            "title": "Teilnehmer-Verwaltung",
+            "description": "Erfassung und Pflege aller Teilnehmer mit Zuordnung zu Pool-Bereichen"
+          },
+          {
+            "icon": "🧪",
+            "title": "Pool-Management",
+            "description": "Verwaltung der Pool-Bereiche (Büro, Fertigung, Montage) und Gruppierung der Proben"
+          },
+          {
+            "icon": "📋",
+            "title": "Test-Dokumentation",
+            "description": "Lückenlose Dokumentation aller Testdurchläufe mit Ergebnissen und Zeitstempeln"
+          },
+          {
+            "icon": "🔐",
+            "title": "Login & Authentifizierung",
+            "description": "Login und Authentifizierung für Mitarbeiter und Administratoren"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Technische Umsetzung",
+        "content": "Die Webanwendung digitalisiert den gesamten Ablauf und stellt eine zentrale, übersichtliche Verwaltung aller relevanten Informationen bereit.\n\nSie erfasst die verschiedenen Pool-Bereiche, ermöglicht die Pflege der Teilnehmer und dokumentiert alle Testdurchläufe mit ihren Ergebnissen. So lässt sich jederzeit nachvollziehen, welche Personen zu welchem Pool gehörten, welche Tests durchgeführt wurden und wie die jeweiligen Befunde ausfielen."
+      },
+      {
+        "type": "callout",
+        "style": "success",
+        "title": "Projekterfolg",
+        "content": "Durch die digitale Abbildung der Prozesse konnten Abläufe beschleunigt, Fehler reduziert und die organisatorische Belastung während der Pandemie deutlich verringert werden.\n\nDie Anwendung bot eine klare Struktur, eine einheitliche Dokumentation und einen zuverlässigen Überblick über alle Testzyklen."
+      }
+    ],
+    "image": "/projects/poolparty/poolparty-01.png",
+    "images": [
+      "/projects/poolparty/poolparty-02.png",
+      "/projects/poolparty/poolparty-03.png",
+      "/projects/poolparty/poolparty-04.png",
+      "/projects/poolparty/poolparty-05.png",
+      "/projects/poolparty/poolparty-06.png",
+      "/projects/poolparty/poolparty-07.png",
+      "/projects/poolparty/poolparty-08.png"
+    ],
+    "icon": "🧬",
+    "tags": ["OOP", "PHP", "Symfony", "Twig", "MySQL", "Fullstack"],
+    "link": "",
+    "github": "",
+    "featured": true,
+    "status": "live"
+  }
+]

@@ -1,0 +1,270 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS Variables */
+:root {
+  --cursor-size: 40px;
+  --noise-opacity: 0.03;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 80px;
+}
+
+/* Enhanced smooth scrolling - works on most modern browsers */
+html, body {
+  scroll-behavior: smooth;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  @apply bg-white dark:bg-dark-950 text-dark-900 dark:text-dark-50;
+  @apply transition-colors duration-300;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* Momentum-based scrolling for WebKit browsers (Safari, Chrome) */
+@supports (-webkit-overflow-scrolling: touch) {
+  html {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Respect user preferences */
+@media (prefers-reduced-motion: reduce) {
+  html, body {
+    scroll-behavior: auto;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-100 dark:bg-dark-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-dark-300 dark:bg-dark-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-dark-400 dark:bg-dark-600;
+}
+
+/* Selection */
+::selection {
+  @apply bg-primary-500 text-white;
+}
+
+/* Custom Cursor */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--cursor-size);
+  height: var(--cursor-size);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.cursor-dot::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-dot.cursor-hover {
+  width: 60px;
+  height: 60px;
+}
+
+.cursor-dot.cursor-hover::before {
+  width: 12px;
+  height: 12px;
+}
+
+/* Noise Overlay */
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: var(--noise-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  animation: noise 8s steps(10) infinite;
+}
+
+@keyframes noise {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-5%, -5%); }
+  20% { transform: translate(-10%, 5%); }
+  30% { transform: translate(5%, -10%); }
+  40% { transform: translate(-5%, 15%); }
+  50% { transform: translate(-10%, 5%); }
+  60% { transform: translate(15%, 0); }
+  70% { transform: translate(0, 10%); }
+  80% { transform: translate(-15%, 0); }
+  90% { transform: translate(10%, 5%); }
+}
+
+/* Gradient Text */
+.gradient-text {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.gradient-text-primary {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);
+}
+
+/* Glass Effect */
+.glass {
+  @apply bg-white/80 dark:bg-white/5 backdrop-blur-xl;
+  @apply border border-dark-200 dark:border-white/10;
+  @apply shadow-lg dark:shadow-none;
+}
+
+/* Button Styles */
+.btn {
+  @apply px-4 py-2 md:px-6 md:py-3 rounded-lg text-sm md:text-base font-semibold transition-all duration-300;
+  @apply hover:scale-105 active:scale-95;
+}
+
+.btn-primary {
+  @apply bg-primary-500 text-white hover:bg-primary-600;
+  @apply shadow-lg shadow-primary-500/50 hover:shadow-xl hover:shadow-primary-500/60;
+}
+
+.btn-secondary {
+  @apply bg-dark-800 dark:bg-dark-700 text-white;
+  @apply hover:bg-dark-700 dark:hover:bg-dark-600;
+}
+
+.btn-outline {
+  @apply border-2 border-dark-800 dark:border-dark-200 text-dark-800 dark:text-dark-200;
+  @apply hover:bg-dark-800 hover:text-white dark:hover:bg-dark-200 dark:hover:text-dark-900;
+}
+
+/* Section Padding */
+.section {
+  @apply px-4 md:px-12;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+/* Container */
+.container-custom {
+  @apply max-w-7xl mx-auto;
+  max-width: 100%;
+}
+
+/* Glow Effect */
+.glow {
+  @apply relative;
+}
+
+.glow::before {
+  content: '';
+  @apply absolute inset-0 rounded-lg opacity-0 transition-opacity duration-300;
+  background: radial-gradient(circle at center, rgba(14, 165, 233, 0.4), transparent 70%);
+  filter: blur(20px);
+  z-index: -1;
+}
+
+.glow:hover::before {
+  @apply opacity-100;
+}
+
+/* Page Transition Overlay */
+.page-transition-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* Scroll Progress Bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #0ea5e9 0%, #06b6d4 100%);
+  z-index: 9997;
+  transition: width 0.1s ease-out;
+}
+
+/* Text Animations */
+.text-reveal {
+  overflow: hidden;
+}
+
+.text-reveal span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(100%);
+}
+
+/* Card Hover Effect */
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+
+.card-3d:hover {
+  transform: translateZ(20px);
+}
+
+/* Input Styles */
+input, textarea {
+  @apply w-full px-4 py-3 rounded-lg;
+  @apply bg-dark-100 dark:bg-dark-800;
+  @apply border border-dark-300 dark:border-dark-700;
+  @apply focus:outline-none focus:ring-2 focus:ring-primary-500;
+  @apply transition-all duration-300;
+}
+
+input:focus, textarea:focus {
+  @apply border-primary-500;
+}
+
+/* Disable transitions on theme change */
+.disable-transitions * {
+  transition: none !important;
+}
+
