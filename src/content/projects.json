@@ -1,5 +1,195 @@
 [
   {
+    "id": "5",
+    "title": "Zeiterfassung Gasthaus Mainaussicht",
+    "description": "Einfache Zeiterfassung für ein Event-Team: Ein-Tipp-Stempeluhr, Admin-Statistiken mit Personalkosten und konfigurierbarer Lohnrundung.",
+    "icon": "⏱️",
+    "image": "/timetracking.png",
+    "images": [
+      "/timetracking_1.png",
+      "/timetracking_2.png"
+    ],
+    "tags": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS", "Docker", "Vercel"],
+    "link": "",
+    "github": "https://github.com/blackburn2601/gasthaus_mainaussicht_timetracking",
+    "featured": true,
+    "status": "live",
+    "contentBlocks": [
+      {
+        "type": "text",
+        "content": "Eine schlanke Zeiterfassung, die speziell für das Event-Team des Gasthaus Mainaussicht entwickelt wurde. Mitarbeiter stempeln sich mit einem einzigen Tipp ein und aus, keine Registrierung, kein Aufwand. Angemeldete Kacheln zeigen die laufende Zeit live an.\n\nDer Admin-Bereich bietet vollständige Kontrolle: Mitarbeiter und Stundenlöhne pflegen, Rundungsregeln einstellen, Zeiten nachträglich korrigieren und Personalkosten einsehen. Alle Daten liegen sicher in PostgreSQL, nichts im Browser, kein Datenverlust."
+      },
+      {
+        "type": "features",
+        "title": "Funktionen",
+        "layout": "grid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "👆",
+            "title": "Ein-Tipp-Stempeluhr",
+            "description": "Kachel antippen = anmelden, nochmal antippen = abmelden. Live-Timer zeigt die laufende Schichtdauer."
+          },
+          {
+            "icon": "📊",
+            "title": "Statistik & Personalkosten",
+            "description": "Erfasste Zeiten je Person, exakt und gerundet, inklusive Gesamtsummen. Personalkosten (€) nur für Admins sichtbar."
+          },
+          {
+            "icon": "🔧",
+            "title": "Admin-Verwaltung",
+            "description": "Mitarbeiter & Stundenlöhne pflegen, Rundungsregel einstellen, Zeiten bearbeiten, Passwort ändern."
+          },
+          {
+            "icon": "🕛",
+            "title": "Schichten über Mitternacht",
+            "description": "Timezone-aware (Europe/Berlin): Schichten über Mitternacht (z.B. Fr 17:00 → Sa 00:30) werden korrekt erfasst und berechnet."
+          },
+          {
+            "icon": "☁️",
+            "title": "Lokal & Cloud",
+            "description": "Derselbe Code läuft lokal per Docker und in der Cloud auf Vercel, es ändert sich nur DATABASE_URL."
+          },
+          {
+            "icon": "📱",
+            "title": "Tablet-optimiert",
+            "description": "QR-Code-Sharing ins selbe WLAN, als PWA zum Home-Bildschirm hinzufügbar, kein Internet im Zelt nötig."
+          }
+        ]
+      },
+      {
+        "type": "metrics",
+        "title": "Tech auf einen Blick",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "⚡",
+            "title": "Next.js",
+            "value": "Frontend & Backend"
+          },
+          {
+            "icon": "🗄️",
+            "title": "PostgreSQL",
+            "value": "via Prisma ORM"
+          },
+          {
+            "icon": "🚀",
+            "title": "Vercel",
+            "value": "Region Frankfurt"
+          }
+        ]
+      },
+      {
+        "type": "features",
+        "title": "Lohnrundung",
+        "layout": "list",
+        "columns": 1,
+        "items": [
+          {
+            "icon": "⚙️",
+            "title": "Konfigurierbares Rundungsintervall",
+            "description": "Wählbar zwischen kaufmännisch (nearest), aufrunden, abrunden oder keine Rundung, je Schicht einzeln berechnet. Die exakte Zeit bleibt in der Statistik immer sichtbar."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "style": "info",
+        "title": "Deployment",
+        "content": "Die App läuft produktiv auf Vercel (Region fra1) mit einer gehosteten PostgreSQL-Datenbank. Für den Offline-Betrieb im Zelt kann sie identisch lokal per Docker Compose gestartet werden, ohne eine einzige Code-Änderung."
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Budget Tracker",
+    "description": "Responsive Web-App für monatliche Finanz- und Vermögensübersicht mit mehreren Szenarien, Charts und optionalem Cloud-Sync.",
+    "icon": "💰",
+    "image": "/budgettracker.png",
+    "images": [
+      "/budgettracker_01.png",
+      "/budgettracker_02.png",
+      "/budgettracker_03.png"
+    ],
+    "tags": ["React", "TypeScript", "Vite", "Tailwind CSS", "Recharts", "Zustand", "Supabase"],
+    "link": "",
+    "github": "https://github.com/blackburn2601/budget-tracker",
+    "featured": true,
+    "status": "live",
+    "contentBlocks": [
+      {
+        "type": "text",
+        "content": "Eine responsive, deutschsprachige Web-App für die monatliche Finanz- und Vermögensübersicht. Die App unterstützt mehrere Szenarien, die sich per Side-by-side-Vergleich gegenüberstellen lassen. Alle Daten liegen im localStorage, ein optionaler Supabase-Cloud-Sync ist ebenfalls integriert."
+      },
+      {
+        "type": "features",
+        "title": "Funktionsbereiche",
+        "layout": "grid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "📊",
+            "title": "Dashboard",
+            "description": "Einkünfte, Kontobelastung, Rest und Vermögen auf einen Blick. Donut-Chart nach Kategorie, Bar-Chart für Einkünfte/Belastung/Rest sowie Asset-Allokation."
+          },
+          {
+            "icon": "🗂️",
+            "title": "Kostenträger",
+            "description": "CRUD je Kategorie mit einklappbaren Zwischensummen, Notizfeld, Einkünfte-Editor und Leasing-Panel."
+          },
+          {
+            "icon": "📈",
+            "title": "Vermögen",
+            "description": "Asset-Verwaltung (Tagesgeld, Depot, Krypto, Gold, Rente) mit Monatszuwachs, Vorausschau und Vermögensentwicklung über alle Szenarien."
+          },
+          {
+            "icon": "🔀",
+            "title": "Szenario-Vergleich",
+            "description": "Side-by-side-Tabelle aller Szenarien mit Fixkosten, Investitionen, Rest und Gesamtvermögen auf einen Blick."
+          },
+          {
+            "icon": "☁️",
+            "title": "Cloud-Sync",
+            "description": "Optionaler Supabase-Sync über die Einstellungen. JSON- und CSV-Export sowie JSON-Import jederzeit verfügbar."
+          },
+          {
+            "icon": "🌙",
+            "title": "Dark Mode & Mobil",
+            "description": "Vollständig responsives Layout mit Dark Mode, mobiler Sidebar und deutscher Währungsformatierung."
+          }
+        ]
+      },
+      {
+        "type": "metrics",
+        "title": "Tech auf einen Blick",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "⚛️",
+            "label": "Frontend",
+            "value": "React 18 + TypeScript"
+          },
+          {
+            "icon": "📦",
+            "label": "State",
+            "value": "Zustand + localStorage"
+          },
+          {
+            "icon": "☁️",
+            "label": "Cloud",
+            "value": "Supabase (optional)"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "style": "info",
+        "title": "Offline-first",
+        "content": "Die App funktioniert vollständig ohne Backend. Alle Daten liegen im localStorage des Browsers. Der Supabase-Cloud-Sync ist optional und lässt sich jederzeit in den Einstellungen aktivieren."
+      }
+    ]
+  },
+  {
     "id": "1",
     "title": "DropCrypt",
     "description": "Anonyme Ende-zu-Ende verschlüsselte Messaging-Plattform mit Zero-Knowledge-Architektur",
@@ -32,7 +222,7 @@
           {
             "icon": "👤",
             "title": "Anonymität",
-            "description": "Keine Registrierung erforderlich - vollständig anonyme Nutzung möglich"
+            "description": "Keine Registrierung erforderlich, vollständig anonyme Nutzung möglich"
           }
         ]
       },
@@ -297,7 +487,7 @@
       "/projects/poolparty/poolparty-08.png"
     ],
     "icon": "🧬",
-    "tags": ["OOP", "PHP", "Symfony", "Twig", "MySQL", "Fullstack"],
+    "tags": ["OOP", "PHP", "Symfony", "Twig", "MySQL"],
     "link": "",
     "github": "",
     "featured": true,

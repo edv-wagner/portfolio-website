@@ -216,45 +216,47 @@ const educationRef = ref<HTMLElement | null>(null)
 const experienceJobs: Experience[] = [
   {
     id: '1',
-    title: 'Software Developer',
-    company: 'Actindo AG - Ismaning (remote)',
-    period: 'März 2023 - Heute',
+    title: 'Software Engineer',
+    company: 'Actindo AG · Ismaning (remote)',
+    period: 'März 2023 bis Heute',
     description: [
-      'Weiterentwicklung der Actindo Core1',
-      'Entwicklung maßgeschneideter Erweiterungen für den Enterprise-Kunden "Nintendo of Europe"',
-      'Optimierung bestehender Workflow-Prozesse',
-      'Durchführung von Code Reviews'
+      'Analyse, Konzeption & Entwicklung kundenspez. Core1-Erweiterungen und Backend-Logiken für Nintendo of Europe (PHP, MySQL, JavaScript)',
+      'Konzeption, Entwicklung & Performance-Optimierung von API-Endpoints',
+      'Sicherstellung von Code-Qualitätsstandards (Reviews, Dokumentation)',
+      'Durchführung von Deployments auf der Produktionsumgebung sowie Maintenance der Staging-Sandboxen (Nintendo of Europe)',
+      'Go-Live-Support (u.a. Nintendo Payment Gateway)',
+      'Täglicher Einsatz von KI-Tools (Claude Code, GitHub Copilot) zur Effizienzsteigerung'
     ],
     current: true,
-    tags: ['Fullstack', 'OOP', 'PHP', 'Doctrine', 'MySQL', 'REST-API', 'Docker', 'Git', 'Code Review', 'Scrum', 'Atlassian', 'ERP']
+    tags: ['PHP', 'MySQL', 'JavaScript', 'Doctrine', 'REST-API', 'Docker', 'Git', 'Code Review', 'Scrum', 'Jira', 'Confluence']
   },
   {
     id: '2',
-    title: 'Junior Developer / Teamlead Development',
-    company: 'tricoma AG - Zeil am Main',
-    period: 'Juli 2021 - März 2023',
+    title: 'Junior Developer & Teamlead',
+    company: 'tricoma AG · Zeil am Main',
+    period: 'Juli 2021 bis März 2023',
     description: [
-      'Leitung des Entwicklungsteams',
-      'Weiterentwicklung der ERP-Software tricoma',
-      'Implementierung verschiedener REST-APIs',
-      'Erstellung detaillierter Dokumentationen',
-      'Third-Level Support',
-      'Kundenbetreuung'
+      'Führungseignung per DNLA-Assessment bestätigt; daraufhin Übernahme der Teamleitung',
+      'Fachliche & disziplinarische Leitung des Dev-Teams',
+      'Führung von Feedback- und Bewerbungsgesprächen',
+      'Entwicklung & Anpassung von tricoma-Apps (PHP, MySQL, JavaScript) inkl. API-Schnittstellen',
+      'Technische Betreuung von Kundenprojekten: Anforderungsanalyse, Umsetzung und direkter Kundenkontakt',
+      'Technischer Ansprechpartner für Schnittstellenpartner (DHL, DPD, Hermes, etc.)'
     ],
-    tags: ['Fullstack', 'PHP', 'MySQL', 'REST-API', 'Team Leadership', 'Scrum', 'ERP']
+    tags: ['PHP', 'MySQL', 'JavaScript', 'REST-API', 'Team Leadership', 'Scrum', 'ERP']
   },
   {
     id: '3',
-    title: 'IT Fachkraft',
-    company: 'Krines GmbH - Sand am Main',
-    period: 'Juli 2018 - Juli 2021',
+    title: 'IT-Fachkraft',
+    company: 'Krines GmbH · Sand am Main',
+    period: 'Juli 2018 bis Juli 2021',
     description: [
-      'Entwicklung von Inhouse-Softwarelösungen',
-      'Administration und Wartung der gesamten IT-Infrastruktur',
-      '1st Level Support für MS365 (intern)',
-      'Technische Betreuung der Firmen-Website'
+      'Entwicklung von Inhouse-Software in C# (Berechtigungsverwaltung) und PHP (z.B. Corona-Pooltest-Webapplikation)',
+      'IT-Betrieb: First-Level-Support MS365, Patchmanagement, Deployment und Lifecycle-Management von Clients & Mobilgeräten',
+      'Pflege von WordPress-Webseiten; technischer Ansprechpartner für Google Ads',
+      'Erstellung von Endanwender-, Anwendungs- und Systemdokumentationen'
     ],
-    tags: ['Fullstack', 'C#', 'OOP', 'PHP', 'Symfony', 'MySQL', 'MS365', 'WordPress', 'TCP/IP', 'Netzwerke']
+    tags: ['C#', 'PHP', 'OOP', 'Symfony', 'MySQL', 'MS365', 'WordPress']
   }
 ]
 
@@ -262,21 +264,14 @@ const experienceJobs: Experience[] = [
 const educationItems: Experience[] = [
   {
     id: 'edu-1',
-    title: 'Ausbildung: Fachinformatiker Anwendungsentwicklung',
-    company: 'optacom GmbH & Co. KG - Obereuerheim',
-    period: '2015 - 2018',
+    title: 'Fachinformatiker Anwendungsentwicklung (IHK)',
+    company: 'optacom GmbH & Co. KG · Obereuerheim',
+    period: '2015 bis 2018',
     description: [
-      'Weiterentwicklung der Optacom Suite 2',
-      'Entwicklung von Hilfssoftware für den IT-Support'
+      'Weiterentwicklung der Optacom Suite 2 (C#, MySQL), u.a. Implementierung eines Natural-Sort-Algorithmus für Messdateien',
+      'Entwicklung von Support-Hilfssoftware (C#), u.a. CPU-Auslastungs-Logging-Tool zur dauerhaften Überwachung der Systemlast'
     ],
-    tags: ['C#', 'OOP', 'MySQL', 'Software Development']
-  },
-  {
-    id: 'edu-2',
-    title: 'Realschulabschluss',
-    company: 'Wallburg-Realschule Eltmann',
-    period: '2015',
-    description: 'Erfolgreich abgeschlossen'
+    tags: ['C#', 'MySQL', 'OOP', 'Software Development']
   }
 ]
 
@@ -319,39 +314,15 @@ const getCommitHash = (index: number): string => {
 }
 
 // Git-Branch Helper Functions for Bildung
-const getEducationBranchName = (index: number): string => {
-  const branches = ['training/main', 'school/main']
-  return branches[index] || 'training'
-}
+const getEducationBranchName = (_index: number): string => 'training/main'
 
-const getEducationBranchColor = (index: number): string => {
-  const colors = [
-    'bg-orange-500',
-    'bg-yellow-500'
-  ]
-  return colors[index] || 'bg-orange-500'
-}
+const getEducationBranchColor = (_index: number): string => 'bg-orange-500'
 
-const getEducationBranchLineColor = (index: number): string => {
-  const colors = [
-    'bg-orange-500',
-    'bg-yellow-500'
-  ]
-  return colors[index] || 'bg-orange-500'
-}
+const getEducationBranchLineColor = (_index: number): string => 'bg-orange-500'
 
-const getEducationBranchNameColor = (index: number): string => {
-  const colors = [
-    'text-orange-400',
-    'text-yellow-400'
-  ]
-  return colors[index] || 'text-orange-400'
-}
+const getEducationBranchNameColor = (_index: number): string => 'text-orange-400'
 
-const getEducationCommitHash = (index: number): string => {
-  const hashes = ['9e4f2a1', '2b8d3c5']
-  return hashes[index] || 'def5678'
-}
+const getEducationCommitHash = (_index: number): string => '9e4f2a1'
 
 onMounted(() => {
   // Title animation

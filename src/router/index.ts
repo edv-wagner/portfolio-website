@@ -7,7 +7,7 @@ const routes: RouteRecordRaw[] = [
     name: 'Home',
     component: () => import('@/pages/Home.vue'),
     meta: {
-      title: 'Sebastian Wagner - Fullstack Developer'
+      title: 'Sebastian Wagner | Software Engineer'
     }
   },
   {
@@ -15,7 +15,7 @@ const routes: RouteRecordRaw[] = [
     name: 'ProjectDetail',
     component: () => import('@/pages/ProjectDetail.vue'),
     meta: {
-      title: 'Projekt Details - Sebastian Wagner'
+      title: 'Projekt Details | Sebastian Wagner'
     }
   },
   // Redirects for old routes

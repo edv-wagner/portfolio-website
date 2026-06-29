@@ -19,13 +19,13 @@
             <h3 class="text-xl md:text-2xl font-bold mb-4">👋 Hi, </h3>
             <div class="space-y-4 text-base md:text-lg text-dark-700 dark:text-dark-300">
               <p>
-                ich bin Sebastian. IT hat mich schon immer fasziniert – egal ob Software, Server oder Netzwerke.
+                ich bin Sebastian. IT hat mich schon immer fasziniert, egal ob Software, Server oder Netzwerke.
               </p>
               <p>
-                Besonders die <strong>Softwareentwicklung</strong> begeistert mich, weil ich gerne eigene Lösungen umsetze und technische Abläufe bis ins Detail verstehen möchte.
+                Besonders die <strong>Softwareentwicklung</strong> begeistert mich, weil ich gerne eigene Lösungen umsetze und technische Abläufe bis ins Detail verstehen möchte. Dabei übernehme ich gerne <strong>End-to-End Verantwortung</strong>: von der ersten Idee über Konzeption und Umsetzung bis zum Go-live und laufenden Support.
               </p>
               <p>
-                Gleichzeitig interessiert mich <strong>IT-Security</strong>, weil mich die technischen Hintergründe und Mechanismen faszinieren und da sie zeigt, wie wichtig stabile und durchdachte Systeme wirklich sind.
+                Was mir besonders Spaß macht, ist das Ausdenken und Entwerfen von Lösungen für konkrete Probleme. Den gesamten Weg von A bis Z zu begleiten und am Ende zu sehen, dass etwas wirklich funktioniert und genutzt wird, ist für mich der schönste Teil der Arbeit.
               </p>
               <p>
                 Ich lerne gerne dazu, probiere Neues aus und vertiefe mein Wissen durch praktische Projekte und Experimente in meiner eigenen Laborumgebung.
@@ -80,7 +80,7 @@ const highlights = [
   {
     icon: '🧩',
     title: 'Struktur & Verständlichkeit',
-    description: 'Software soll nachvollziehbar sein – vorallem für die jenigen, die später damit arbeiten. Klarheit schlägt Komplexität.'
+    description: 'Software soll nachvollziehbar sein, vor allem für diejenigen, die später damit arbeiten. Klarheit schlägt Komplexität.'
   },
   {
     icon: '🤝',
@@ -90,7 +90,7 @@ const highlights = [
   {
     icon: '🛡️',
     title: 'Moderne Technologien',
-    description: 'Mit besonderem Fokus auf den Sicherheitsaspekt – von API-Design über Cloud-Infrastruktur bis zu Security Best Practices.'
+    description: 'Mit besonderem Fokus auf den Sicherheitsaspekt: von API-Design über Cloud-Infrastruktur bis zu Security Best Practices.'
   },
   {
     icon: '🚀',

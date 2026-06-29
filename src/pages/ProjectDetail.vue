@@ -89,7 +89,7 @@
                 >
                   <img 
                     :src="project.image" 
-                    :alt="`${project.title} - Hauptbild`"
+                    :alt="`${project.title} | Hauptbild`"
                     class="w-full h-32 object-cover"
                   />
                 </div>
@@ -104,7 +104,7 @@
                 >
                   <img 
                     :src="img" 
-                    :alt="`${project.title} - Bild ${index + 2}`"
+                    :alt="`${project.title} | Bild ${index + 2}`"
                     class="w-full h-32 object-cover"
                   />
                 </div>
@@ -346,7 +346,7 @@ const handleKeydown = (e: KeyboardEvent) => {
 onMounted(() => {
   // Update document title
   if (project.value) {
-    document.title = `${project.value.title} - Sebastian Wagner`
+    document.title = `${project.value.title} | Sebastian Wagner`
     // Set initial selected image
     selectedImage.value = project.value.image
   }

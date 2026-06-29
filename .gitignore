@@ -26,3 +26,6 @@ dist-ssr
 # Public directory - only track favicon.svg
 public/*
 !public/favicon.svg
+
+# CV / private documents
+Lebenslauf*.pdf

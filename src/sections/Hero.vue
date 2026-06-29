@@ -31,8 +31,8 @@
             <div class="relative p-1">
               <div class="w-56 h-56 md:w-64 md:h-64 lg:w-72 lg:h-72 rounded-full overflow-hidden border-4 border-white dark:border-dark-800 shadow-2xl cursor-hover-target hover:scale-110 transition-transform duration-300 bg-white dark:bg-dark-800">
                 <!-- Placeholder/Avatar - Replace src with your image path -->
-                <img 
-                  src="/profile.jpg" 
+                <img
+                  :src="profileImageSrc"
                   alt="Sebastian Wagner"
                   class="w-full h-full object-cover"
                   style="object-position: center 30%;"
@@ -60,7 +60,7 @@
         <!-- Role -->
         <div ref="roleRef" class="mb-4 opacity-0">
           <p class="text-lg md:text-3xl text-dark-600 dark:text-dark-400 font-medium">
-            Fullstack Developer<br>
+            Software Engineer
           </p>
         </div>
 
@@ -128,6 +128,7 @@ const ctaRef = ref<HTMLElement | null>(null)
 const scrollIndicatorRef = ref<HTMLElement | null>(null)
 const floatingElements = ref<HTMLElement | null>(null)
 
+const profileImageSrc = '/profile.jpg'
 const fullName = 'Hallo, ich bin Sebastian Wagner'
 const displayedText = ref('')
 const isTypingComplete = ref(false)

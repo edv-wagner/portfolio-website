@@ -4,7 +4,7 @@
       <div class="flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="text-center md:text-left">
           <p class="text-2xl font-bold gradient-text-primary mb-2">Sebastian Wagner</p>
-          <p class="text-dark-400">Fullstack Developer</p>
+          <p class="text-dark-400">Software Engineer</p>
         </div>
 
           <div class="flex gap-6">
@@ -34,7 +34,7 @@
       </div>
 
         <div class="mt-8 pt-8 border-t border-dark-300 dark:border-dark-800 text-center text-dark-500 dark:text-dark-500 text-sm">
-        <p class="mb-2">© 2025 Sebastian Wagner</p>
+        <p class="mb-2">© 2026 Sebastian Wagner</p>
         <p>Built with ❤️ and ☕ using Vue.js</p>
       </div>
     </div>

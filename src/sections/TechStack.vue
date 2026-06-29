@@ -75,6 +75,7 @@ const categories: Category[] = [
     name: 'Paradigmen & Sprachen',
     items: [
       { name: 'OOP', icon: '🎯', description: 'Objektorientierte Programmierung' },
+      { name: 'MVC-Pattern', icon: '🔄', description: 'Model-View-Controller Architekturmuster' },
       { name: 'PHP', icon: '🐘', description: 'Serverseitige Programmiersprache' },
       { name: 'JavaScript', icon: '🟨', description: 'Web-Programmiersprache' },
       { name: 'Python', icon: '🐍', description: 'Scripting' },
@@ -98,7 +99,8 @@ const categories: Category[] = [
       { name: 'Node.js', icon: '🟢', description: 'JavaScript Backend Runtime (Basics)' },
       { name: 'REST APIs', icon: '🔌', description: 'Schnittstellen-Design & API-Architektur' },
       { name: 'MACH-Architektur', icon: '🏗️', description: 'Microservices, API-first, Cloud-native, Headless' },
-      { name: 'Doctrine ORM', icon: '📚', description: 'Object-Relational Mapping für PHP' }
+      { name: 'Doctrine ORM', icon: '📚', description: 'Object-Relational Mapping für PHP' },
+      { name: 'PHPUnit', icon: '🧪', description: 'Unit-Testing für PHP' }
     ]
   },
   {
@@ -113,6 +115,7 @@ const categories: Category[] = [
     name: 'DevOps & Infrastruktur',
     items: [
       { name: 'Docker', icon: '🐳', description: 'Containerisierung' },
+      { name: 'n8n', icon: '⚙️', description: 'Workflow-Automatisierung' },
       { name: 'NGINX', icon: '🌐', description: 'Reverse Proxy, SSL, Routing' },
       { name: 'Proxmox VE', icon: '📦', description: 'Virtualisierung (LXC & VMs)' },
       { name: 'TCP/IP Netzwerke', icon: '🔒', description: 'HTTP/HTTPS, DNS, DHCP, FTP/FTPS, SSH, VPN, Routing, UFW, NAT, etc.' },
@@ -142,6 +145,7 @@ const categories: Category[] = [
     items: [
       { name: 'GitHub', icon: '🐙', description: 'Versionskontrolle & Repositories' },
       { name: 'GitLab', icon: '🦊', description: 'Versionskontrolle & Repositories' },
+      { name: 'Git', icon: '🔀', description: 'Versionskontrolle' },
       { name: 'VSCode', icon: '💻', description: 'Moderner Code Editor' },
       { name: 'PhpStorm', icon: '🚀', description: 'Professionelle PHP IDE' },
       { name: 'Postman', icon: '📮', description: 'API Client' },
@@ -149,7 +153,9 @@ const categories: Category[] = [
       { name: 'Unit-Tests', icon: '🧪', description: 'Automatisiertes Testing' },
       { name: 'Scrum / Agile', icon: '🔁', description: 'Iteratives Arbeiten & Teamkommunikation' },
       { name: 'Code Reviews', icon: '✔️', description: 'Kollaboration' },
-      { name: 'KI-gestützte Entwicklung', icon: '🤖', description: 'GitHub Copilot, Cursor' }
+      { name: 'Claude Code', icon: '🤖', description: 'KI-gestützte Entwicklung, täglicher Einsatz' },
+      { name: 'GitHub Copilot', icon: '🦾', description: 'KI-Coding-Assistent' },
+      { name: 'OpenClaw', icon: '🦅', description: 'KI-Tool zur Effizienzsteigerung' }
     ]
   },
   {
