@@ -23,9 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 
-# Public directory - only track favicon.svg
-public/*
-!public/favicon.svg
+# Legacy branch: portfolio images are TRACKED here so this branch is
+# self-contained and buildable from a fresh clone. Do not carry this
+# change to the rebuild branch without re-optimising the assets first.
 
 # CV / private documents
 Lebenslauf*.pdf
