@@ -1,5 +1,115 @@
 [
   {
+    "id": "7",
+    "title": "B2B Lead Generator (n8n)",
+    "description": "Vollautomatischer n8n-Workflow zur Generierung qualifizierter B2B-Leads für die Solarbranche: Unternehmenssuche, Solar-Potenzialanalyse und Kontaktdaten-Enrichment in einem selbstständigen Pipeline.",
+    "icon": "⚡",
+    "image": "/b2b_solar_lead.png",
+    "tags": ["n8n", "Google Places API", "Google Solar API", "Workflow Automation", "B2B", "No-Code"],
+    "link": "",
+    "github": "",
+    "featured": true,
+    "status": "live",
+    "contentBlocks": [
+      {
+        "type": "text",
+        "content": "Ein vollautomatischer n8n-Workflow zur Generierung qualifizierter B2B-Leads für ein Unternehmen in der Solarbranche. Das System identifiziert Unternehmen in definierten Postleitzahlgebieten, bewertet deren Gebäude auf Solar-Potenzial über die Google Solar API und speichert ausschließlich solargeeignete Kandidaten als Leads in einer strukturierten Datentabelle.\n\nDer Workflow läuft vollständig self-contained ohne externen Input, alle 30 Tage automatisch per Schedule Trigger sowie auf Wunsch manuell."
+      },
+      {
+        "type": "workflow",
+        "title": "Architektur & Datenfluss",
+        "steps": [
+          {
+            "number": 1,
+            "title": "Initialisierung",
+            "description": "Blacklist wird aus der n8n Data Table geladen. Ziel-Postleitzahlen werden aus einem Google Sheet eingelesen. Beide Datensätze stehen für den gesamten Run bereit.",
+            "icon": "🗂️"
+          },
+          {
+            "number": 2,
+            "title": "Discovery & Filterung",
+            "description": "Google Places API sucht bis zu 20 Unternehmen pro PLZ mit automatischer Pagination. Doppelte Treffer über PLZ-Grenzen werden dedupliziert. Bereits im Solarsektor tätige Unternehmen sowie Blacklist-Einträge werden herausgefiltert.",
+            "icon": "🔍"
+          },
+          {
+            "number": 3,
+            "title": "Kontaktdaten-Enrichment",
+            "description": "Zweiter Places-API-Call pro Unternehmen holt Telefonnummer und Website-URL. Die Firmenwebsite wird geladen und per Regex wird die erste valide E-Mail-Adresse extrahiert, dabei werden System-Domains automatisch ausgeschlossen.",
+            "icon": "📇"
+          },
+          {
+            "number": 4,
+            "title": "Solar-Bewertung",
+            "description": "Google Solar API (buildingInsights) analysiert das Gebäude anhand der Koordinaten: maximale Panelanzahl, nutzbare Dachfläche in m² und geschätzte Jahresenergie in kWh.",
+            "icon": "☀️"
+          },
+          {
+            "number": 5,
+            "title": "Qualifizierung & Speicherung",
+            "description": "Nur Gebäude mit mindestens 25 möglichen Paneelen bestehen den Hard-Filter. Qualifizierte Leads werden mit allen 13 Feldern (Stammdaten, Kontakt, Solar-Kennzahlen) in der n8n Data Table gespeichert.",
+            "icon": "✅"
+          }
+        ]
+      },
+      {
+        "type": "metrics",
+        "title": "Solar-Kennzahlen je Lead",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "🔲",
+            "label": "Panelanzahl",
+            "value": "max. mögliche Panels"
+          },
+          {
+            "icon": "📐",
+            "label": "Dachfläche",
+            "value": "nutzbare m²"
+          },
+          {
+            "icon": "⚡",
+            "label": "Jahresenergie",
+            "value": "geschätzte kWh/Jahr"
+          }
+        ]
+      },
+      {
+        "type": "features",
+        "title": "Technische Details",
+        "layout": "grid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "🔄",
+            "title": "Schedule Trigger",
+            "description": "Vollautomatischer Lauf alle 30 Tage, zusätzlich manuell auslösbar für Tests. Kein externer Input erforderlich."
+          },
+          {
+            "icon": "📄",
+            "title": "Pagination",
+            "description": "Automatische Weiterverarbeitung über nextPageToken der Places API, um alle verfügbaren Ergebnisse pro PLZ zu erfassen."
+          },
+          {
+            "icon": "🚫",
+            "title": "Blacklist-Abgleich",
+            "description": "Unicode-normierter, case-insensitiver Abgleich gegen eine gepflegte Blacklist-Tabelle, befüllt durch einen separaten Import-Workflow."
+          },
+          {
+            "icon": "🌐",
+            "title": "E-Mail-Extraktion",
+            "description": "Website-Abruf mit 8s Timeout, Fehlertoleranz bei nicht erreichbaren Seiten. Regex-Extraktion filtert System-Domains automatisch heraus."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "style": "success",
+        "title": "Ergebnis",
+        "content": "Der Workflow liefert ausschließlich qualifizierte Leads: Unternehmen mit Kontaktdaten, realer Solar-Eignung des Gebäudes und einem Mindest-Potenzial von 25 Paneelen. Manuelle Vorarbeit entfällt vollständig."
+      }
+    ]
+  },
+  {
     "id": "5",
     "title": "Zeiterfassung Gasthaus Mainaussicht",
     "description": "Einfache Zeiterfassung für ein Event-Team: Ein-Tipp-Stempeluhr, Admin-Statistiken mit Personalkosten und konfigurierbarer Lohnrundung.",
