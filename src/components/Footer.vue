@@ -9,7 +9,7 @@
 
           <div class="flex gap-6">
             <a
-              href="https://github.com/blackburn2601"
+              href="https://github.com/edv-wagner"
               target="_blank"
               rel="noopener"
               class="cursor-hover-target hover:text-primary-500 dark:hover:text-primary-400 transition-colors"

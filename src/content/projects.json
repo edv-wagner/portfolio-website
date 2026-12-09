@@ -121,7 +121,7 @@
     ],
     "tags": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS", "Docker", "Vercel"],
     "link": "",
-    "github": "https://github.com/blackburn2601/gasthaus_mainaussicht_timetracking",
+    "github": "https://github.com/edv-wagner/gasthaus_mainaussicht_timetracking",
     "featured": true,
     "status": "live",
     "contentBlocks": [
@@ -223,7 +223,7 @@
     ],
     "tags": ["React", "TypeScript", "Vite", "Tailwind CSS", "Recharts", "Zustand", "Supabase"],
     "link": "",
-    "github": "https://github.com/blackburn2601/budget-tracker",
+    "github": "https://github.com/edv-wagner/budget-tracker",
     "featured": true,
     "status": "live",
     "contentBlocks": [

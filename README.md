@@ -123,4 +123,4 @@ MIT
 
 ## Author
 
-**Sebastian Wagner** · [edv-wagner.com](https://edv-wagner.com) · [LinkedIn](https://www.linkedin.com/in/sebastian-wagner-3b332025a/) · [GitHub](https://github.com/blackburn2601)
+**Sebastian Wagner** · [edv-wagner.com](https://edv-wagner.com) · [LinkedIn](https://www.linkedin.com/in/sebastian-wagner-3b332025a/) · [GitHub](https://github.com/edv-wagner)
